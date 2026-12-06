@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Sayko
+# 👋 Hi, I'm Sayko!
 
 15 y/o developer from Belgium 🇧🇪  
 Speaking French and English.  
